@@ -11,8 +11,13 @@ export default function Texto() {
                     <h4>Subseção</h4>
                     <h5>Detalhes</h5>
                 </div>
-
             </div>
+
+        <div className="citacao">
+            <blockquote>"O melhor café</blockquote>
+            <cite>Fulano de Tal</cite>
+            </div>
+        
         </section>
     );
 }
